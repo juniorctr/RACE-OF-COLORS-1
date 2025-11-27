@@ -1,0 +1,1 @@
+draw_text(220, 380, "Pontos: " + string(global.score,))
